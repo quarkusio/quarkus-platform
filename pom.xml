@@ -83,7 +83,7 @@
 
         <quarkus-google-cloud-services.version>2.25.1</quarkus-google-cloud-services.version>
         <quarkus-vault.version>5.0.0</quarkus-vault.version>
-        <quarkus-operator-sdk.version>7.8.0</quarkus-operator-sdk.version>
+        <quarkus-operator-sdk.version>8.0.0</quarkus-operator-sdk.version>
         <quarkus-langchain4j.version>2.0.0</quarkus-langchain4j.version>
         <quarkus-jms.version>0.4.1</quarkus-jms.version>
         <quarkus-mcp-server.version>2.1.0</quarkus-mcp-server.version>
