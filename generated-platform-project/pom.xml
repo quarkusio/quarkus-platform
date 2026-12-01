@@ -20,6 +20,7 @@
     <module>quarkus-cxf</module>
     <module>quarkus-hazelcast</module>
     <module>quarkus-debezium</module>
+    <module>quarkus-operator-sdk</module>
     <module>quarkus-langchain4j</module>
     <module>quarkus-mcp-server</module>
     <module>quarkus-jms</module>

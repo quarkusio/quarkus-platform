@@ -646,8 +646,6 @@
                                 </member>
                                 <member>
                                     <name>OperatorSDK</name>
-                                    <!-- Disabled for Quarkus 4 -->
-                                    <enabled>false</enabled>
                                     <bom>io.quarkiverse.operatorsdk:quarkus-operator-sdk-bom:${quarkus-operator-sdk.version}</bom>
                                     <release>
                                         <lastDetectedBomUpdate>io.quarkus.platform:quarkus-operator-sdk-bom:3.39.0.CR1</lastDetectedBomUpdate>
