@@ -15,5 +15,6 @@
     <module>bom</module>
     <module>descriptor</module>
     <module>properties</module>
+    <module>integration-tests</module>
   </modules>
 </project>
