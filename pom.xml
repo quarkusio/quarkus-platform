@@ -81,7 +81,7 @@
         <drools-quarkus.version>8.33.0.Final</drools-quarkus.version>
         <optaplanner-quarkus.version>9.37.0.Final</optaplanner-quarkus.version>
 
-        <quarkus-google-cloud-services.version>2.25.1</quarkus-google-cloud-services.version>
+        <quarkus-google-cloud-services.version>3.0.0</quarkus-google-cloud-services.version>
         <quarkus-vault.version>5.0.0</quarkus-vault.version>
         <quarkus-operator-sdk.version>8.0.0</quarkus-operator-sdk.version>
         <quarkus-langchain4j.version>2.0.0</quarkus-langchain4j.version>
@@ -635,8 +635,6 @@
                                 </member>
                                 <member>
                                     <name>GoogleCloudServices</name>
-                                    <!-- Disabled for Quarkus 4: DevServicesResultBuildItem$RunningDevService removed -->
-                                    <enabled>false</enabled>
                                     <bom>io.quarkiverse.googlecloudservices:quarkus-google-cloud-services-bom:${quarkus-google-cloud-services.version}</bom>
                                     <release>
                                         <lastDetectedBomUpdate>io.quarkus.platform:quarkus-google-cloud-services-bom:3.38.0.CR1</lastDetectedBomUpdate>
