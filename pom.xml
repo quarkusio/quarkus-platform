@@ -86,7 +86,7 @@
         <quarkus-operator-sdk.version>8.0.0</quarkus-operator-sdk.version>
         <quarkus-langchain4j.version>2.0.0</quarkus-langchain4j.version>
         <quarkus-jms.version>0.4.1</quarkus-jms.version>
-        <quarkus-mcp-server.version>2.1.0</quarkus-mcp-server.version>
+        <quarkus-mcp-server.version>3.0.0.Alpha1</quarkus-mcp-server.version>
         <quarkus-flow.version>1.1.3</quarkus-flow.version>
 
         <quarkus-platform-bom-generator.version>0.0.138</quarkus-platform-bom-generator.version>
@@ -771,16 +771,32 @@
                                         <mavenFailsafePlugin>true</mavenFailsafePlugin>
                                         <packageApplication>true</packageApplication>
                                     </defaultTestConfig>
-                                    <!-- Pending: https://github.com/quarkiverse/quarkus-mcp-server/issues/491
                                     <tests>
                                         <test>
-                                            <artifact>io.quarkiverse.mcp:quarkus-mcp-server-sse-integration-tests:${quarkus-mcp-server.version}</artifact>
+                                            <artifact>io.quarkiverse.mcp:quarkus-mcp-server-hibernate-validator-integration-tests:${quarkus-mcp-server.version}</artifact>
+                                        </test>
+                                        <test>
+                                            <artifact>io.quarkiverse.mcp:quarkus-mcp-server-http-integration-tests:${quarkus-mcp-server.version}</artifact>
+                                        </test>
+                                        <test>
+                                            <artifact>io.quarkiverse.mcp:quarkus-mcp-server-http-tracing-integration-tests:${quarkus-mcp-server.version}</artifact>
+                                        </test>
+                                        <test>
+                                            <artifact>io.quarkiverse.mcp:quarkus-mcp-server-schema-validator-integration-tests:${quarkus-mcp-server.version}</artifact>
                                         </test>
                                         <test>
                                             <artifact>io.quarkiverse.mcp:quarkus-mcp-server-stdio-integration-tests:${quarkus-mcp-server.version}</artifact>
                                         </test>
+                                        <test>
+                                            <artifact>io.quarkiverse.mcp:quarkus-mcp-server-stdio-tracing-integration-tests:${quarkus-mcp-server.version}</artifact>
+                                        </test>
+                                        <test>
+                                            <artifact>io.quarkiverse.mcp:quarkus-mcp-server-websocket-integration-tests:${quarkus-mcp-server.version}</artifact>
+                                        </test>
+                                        <test>
+                                            <artifact>io.quarkiverse.mcp:quarkus-mcp-server-websocket-tracing-integration-tests:${quarkus-mcp-server.version}</artifact>
+                                        </test>
                                     </tests>
-                                    -->
                                 </member>
                                 <member>
                                     <name>JMS</name>
