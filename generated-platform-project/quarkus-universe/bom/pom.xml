@@ -5157,12 +5157,12 @@
       <dependency>
         <groupId>io.quarkiverse.httpproblem</groupId>
         <artifactId>quarkus-http-problem</artifactId>
-        <version>4.0.0.Beta2</version>
+        <version>4.0.0</version>
       </dependency>
       <dependency>
         <groupId>io.quarkiverse.httpproblem</groupId>
         <artifactId>quarkus-http-problem-deployment</artifactId>
-        <version>4.0.0.Beta2</version>
+        <version>4.0.0</version>
       </dependency>
       <dependency>
         <groupId>io.quarkiverse.jms</groupId>
