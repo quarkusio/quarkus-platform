@@ -6,3 +6,4 @@ com.atlassian.platform.dependencies
 com.atlassian.plugins.rest
 com.atlassian.event
 com.atlassian.httpclient
+io.atlassian.util.concurrent
