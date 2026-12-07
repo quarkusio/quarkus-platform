@@ -18,6 +18,7 @@
     <module>quarkus-cassandra</module>
     <module>quarkus-amazon-services</module>
     <module>quarkus-cxf</module>
+    <module>quarkus-camel</module>
     <module>quarkus-hazelcast</module>
     <module>quarkus-debezium</module>
     <module>quarkus-operator-sdk</module>

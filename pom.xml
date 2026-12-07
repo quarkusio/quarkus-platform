@@ -58,7 +58,7 @@
         <quarkus.version>4.0.1</quarkus.version>
         <quarkus-bom.version>${quarkus.version}</quarkus-bom.version>
 
-        <camel-quarkus.version>3.40.0</camel-quarkus.version>
+        <camel-quarkus.version>4.0.0</camel-quarkus.version>
         <camel-quarkus-test-list.version>${camel-quarkus.version}</camel-quarkus-test-list.version>
 
         <!-- If you made changes to the integration tests pom of Amazon Services,
@@ -409,8 +409,7 @@
                                 </member>
                                 <member>
                                     <name>Camel</name>
-                                    <!-- Disabled for Quarkus 4: not yet ported -->
-                                    <enabled>false</enabled>
+                                    <enabled>true</enabled>
                                     <bom>org.apache.camel.quarkus:camel-quarkus-bom:${camel-quarkus.version}</bom>
                                     <release>
                                         <lastDetectedBomUpdate>io.quarkus.platform:quarkus-camel-bom:3.39.0.CR1</lastDetectedBomUpdate>
@@ -426,19 +425,19 @@
                                             <skip>true</skip>
                                             <artifact>org.apache.camel.quarkus:camel-quarkus-integration-test-kafka-oauth:${camel-quarkus-test-list.version}</artifact>
                                         </test>
-                                        <test><!-- Workaround temporary WIP Camel 4 https://github.com/apache/camel-quarkus/issues/4462 -->
-                                            <excluded>true</excluded>
-                                            <artifact>org.apache.camel.quarkus:camel-quarkus-integration-test-avro-rpc:${camel-quarkus-test-list.version}</artifact>
+                                        <test><!-- https://github.com/apache/camel-quarkus/issues/9358 -->
+                                            <skip>true</skip>
+                                            <artifact>org.apache.camel.quarkus:camel-quarkus-integration-test-arangodb:${camel-quarkus-test-list.version}</artifact>
+                                        </test>
+                                        <test><!-- https://github.com/apache/camel-quarkus/issues/9643 -->
+                                            <skip>true</skip>
+                                            <artifact>org.apache.camel.quarkus:camel-quarkus-junit:${camel-quarkus-test-list.version}</artifact>
                                         </test>
                                         <test>
                                             <artifact>org.apache.camel.quarkus:camel-quarkus-integration-test-jt400-mocked:${camel-quarkus-test-list.version}</artifact>
                                             <systemProperties>
                                                 <quarkus.test.flat-class-path>true</quarkus.test.flat-class-path>
                                             </systemProperties>
-                                        </test>
-                                        <test><!-- Disable MinIO tests due to official container images being removed from most public registries -->
-                                            <skip>true</skip>
-                                            <artifact>org.apache.camel.quarkus:camel-quarkus-integration-test-minio:${camel-quarkus-test-list.version}</artifact>
                                         </test>
                                     </tests>
                                 </member>
