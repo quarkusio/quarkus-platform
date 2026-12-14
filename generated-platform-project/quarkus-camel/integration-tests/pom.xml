@@ -14,6 +14,7 @@
   <modules>
     <module>camel-quarkus-integration-test-kafka-oauth</module>
     <module>camel-quarkus-integration-test-arangodb</module>
+    <module>camel-quarkus-junit</module>
     <module>camel-quarkus-junit-tests</module>
     <module>camel-quarkus-integration-test-aws2-grouped</module>
     <module>camel-quarkus-integration-test-jt400-mocked</module>
@@ -245,7 +246,6 @@
     <module>camel-quarkus-integration-test-xsd-json</module>
     <module>camel-quarkus-integration-test-xslt-saxon</module>
     <module>camel-quarkus-integration-test-zendesk</module>
-    <module>camel-quarkus-junit</module>
   </modules>
   <properties>
     <gpg.skip>true</gpg.skip>
