@@ -8,6 +8,9 @@
   </parent>
   <artifactId>camel-quarkus-junit-tests</artifactId>
   <name>Quarkus Platform - Camel - Integration Tests - camel-quarkus-junit-tests</name>
+  <properties>
+    <maven.test.skip>true</maven.test.skip>
+  </properties>
   <dependencies>
     <dependency>
       <groupId>org.apache.camel.quarkus</groupId>
@@ -157,6 +160,7 @@
                   <goal>build</goal>
                 </goals>
                 <configuration>
+                  <skip>true</skip>
                   <appArtifact>org.apache.camel.quarkus:camel-quarkus-junit-tests:${camel-quarkus.version}</appArtifact>
                 </configuration>
               </execution>

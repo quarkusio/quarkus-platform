@@ -431,7 +431,7 @@
                                         </test>
                                         <test><!-- https://github.com/apache/camel-quarkus/issues/9643 -->
                                             <skip>true</skip>
-                                            <artifact>org.apache.camel.quarkus:camel-quarkus-junit:${camel-quarkus-test-list.version}</artifact>
+                                            <artifact>org.apache.camel.quarkus:camel-quarkus-junit-tests:${camel-quarkus-test-list.version}</artifact>
                                         </test>
                                         <test>
                                             <artifact>org.apache.camel.quarkus:camel-quarkus-integration-test-jt400-mocked:${camel-quarkus-test-list.version}</artifact>
