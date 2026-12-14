@@ -433,6 +433,19 @@
                                             <skip>true</skip>
                                             <artifact>org.apache.camel.quarkus:camel-quarkus-junit:${camel-quarkus-test-list.version}</artifact>
                                         </test>
+                                        <test><!-- https://github.com/apache/camel-quarkus/issues/9643 -->
+                                            <skip>true</skip>
+                                            <artifact>org.apache.camel.quarkus:camel-quarkus-junit-tests:${camel-quarkus-test-list.version}</artifact>
+                                        </test>
+                                        <test><!-- Floci cannot yet handle Athena REST-JSON calls from the latest AWS SDK. https://github.com/apache/camel-quarkus/pull/9692 -->
+                                            <artifact>org.apache.camel.quarkus:camel-quarkus-integration-test-aws2-grouped:${camel-quarkus-test-list.version}</artifact>
+                                            <jvmExcludes>
+                                                <exclude>**/GroupedAws2AthenaTest*</exclude>
+                                            </jvmExcludes>
+                                            <nativeExcludes>
+                                                <exclude>**/GroupedAws2AthenaIT*</exclude>
+                                            </nativeExcludes>
+                                        </test>
                                         <test>
                                             <artifact>org.apache.camel.quarkus:camel-quarkus-integration-test-jt400-mocked:${camel-quarkus-test-list.version}</artifact>
                                             <systemProperties>
