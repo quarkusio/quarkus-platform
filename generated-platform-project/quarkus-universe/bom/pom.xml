@@ -242,6 +242,181 @@
         </exclusions>
       </dependency>
       <dependency>
+        <groupId>cloud.openworkflow.sdk</groupId>
+        <artifactId>openworkflow-annotations</artifactId>
+        <version>8.0.0-CR2</version>
+      </dependency>
+      <dependency>
+        <groupId>cloud.openworkflow.sdk</groupId>
+        <artifactId>openworkflow-api</artifactId>
+        <version>8.0.0-CR2</version>
+      </dependency>
+      <dependency>
+        <groupId>cloud.openworkflow.sdk</groupId>
+        <artifactId>openworkflow-common-api</artifactId>
+        <version>8.0.0-CR2</version>
+      </dependency>
+      <dependency>
+        <groupId>cloud.openworkflow.sdk</groupId>
+        <artifactId>openworkflow-common-http</artifactId>
+        <version>8.0.0-CR2</version>
+      </dependency>
+      <dependency>
+        <groupId>cloud.openworkflow.sdk</groupId>
+        <artifactId>openworkflow-common-http-jakarta</artifactId>
+        <version>8.0.0-CR2</version>
+      </dependency>
+      <dependency>
+        <groupId>cloud.openworkflow.sdk</groupId>
+        <artifactId>openworkflow-common-openapi</artifactId>
+        <version>8.0.0-CR2</version>
+      </dependency>
+      <dependency>
+        <groupId>cloud.openworkflow.sdk</groupId>
+        <artifactId>openworkflow-common-openapi-jackson</artifactId>
+        <version>8.0.0-CR2</version>
+      </dependency>
+      <dependency>
+        <groupId>cloud.openworkflow.sdk</groupId>
+        <artifactId>openworkflow-fluent-spec</artifactId>
+        <version>8.0.0-CR2</version>
+      </dependency>
+      <dependency>
+        <groupId>cloud.openworkflow.sdk</groupId>
+        <artifactId>openworkflow-impl-a2a</artifactId>
+        <version>8.0.0-CR2</version>
+      </dependency>
+      <dependency>
+        <groupId>cloud.openworkflow.sdk</groupId>
+        <artifactId>openworkflow-impl-container</artifactId>
+        <version>8.0.0-CR2</version>
+      </dependency>
+      <dependency>
+        <groupId>cloud.openworkflow.sdk</groupId>
+        <artifactId>openworkflow-impl-core</artifactId>
+        <version>8.0.0-CR2</version>
+      </dependency>
+      <dependency>
+        <groupId>cloud.openworkflow.sdk</groupId>
+        <artifactId>openworkflow-impl-cron</artifactId>
+        <version>8.0.0-CR2</version>
+      </dependency>
+      <dependency>
+        <groupId>cloud.openworkflow.sdk</groupId>
+        <artifactId>openworkflow-impl-function</artifactId>
+        <version>8.0.0-CR2</version>
+      </dependency>
+      <dependency>
+        <groupId>cloud.openworkflow.sdk</groupId>
+        <artifactId>openworkflow-impl-grpc</artifactId>
+        <version>8.0.0-CR2</version>
+      </dependency>
+      <dependency>
+        <groupId>cloud.openworkflow.sdk</groupId>
+        <artifactId>openworkflow-impl-http-jakarta</artifactId>
+        <version>8.0.0-CR2</version>
+      </dependency>
+      <dependency>
+        <groupId>cloud.openworkflow.sdk</groupId>
+        <artifactId>openworkflow-impl-http-jakarta-jackson</artifactId>
+        <version>8.0.0-CR2</version>
+      </dependency>
+      <dependency>
+        <groupId>cloud.openworkflow.sdk</groupId>
+        <artifactId>openworkflow-impl-jackson</artifactId>
+        <version>8.0.0-CR2</version>
+      </dependency>
+      <dependency>
+        <groupId>cloud.openworkflow.sdk</groupId>
+        <artifactId>openworkflow-impl-jq</artifactId>
+        <version>8.0.0-CR2</version>
+      </dependency>
+      <dependency>
+        <groupId>cloud.openworkflow.sdk</groupId>
+        <artifactId>openworkflow-impl-json</artifactId>
+        <version>8.0.0-CR2</version>
+      </dependency>
+      <dependency>
+        <groupId>cloud.openworkflow.sdk</groupId>
+        <artifactId>openworkflow-impl-lifecycle-events</artifactId>
+        <version>8.0.0-CR2</version>
+      </dependency>
+      <dependency>
+        <groupId>cloud.openworkflow.sdk</groupId>
+        <artifactId>openworkflow-impl-model</artifactId>
+        <version>8.0.0-CR2</version>
+      </dependency>
+      <dependency>
+        <groupId>cloud.openworkflow.sdk</groupId>
+        <artifactId>openworkflow-impl-openapi-jackson</artifactId>
+        <version>8.0.0-CR2</version>
+      </dependency>
+      <dependency>
+        <groupId>cloud.openworkflow.sdk</groupId>
+        <artifactId>openworkflow-impl-script-js</artifactId>
+        <version>8.0.0-CR2</version>
+      </dependency>
+      <dependency>
+        <groupId>cloud.openworkflow.sdk</groupId>
+        <artifactId>openworkflow-impl-script-python</artifactId>
+        <version>8.0.0-CR2</version>
+      </dependency>
+      <dependency>
+        <groupId>cloud.openworkflow.sdk</groupId>
+        <artifactId>openworkflow-impl-test</artifactId>
+        <version>8.0.0-CR2</version>
+      </dependency>
+      <dependency>
+        <groupId>cloud.openworkflow.sdk</groupId>
+        <artifactId>openworkflow-impl-validation</artifactId>
+        <version>8.0.0-CR2</version>
+      </dependency>
+      <dependency>
+        <groupId>cloud.openworkflow.sdk</groupId>
+        <artifactId>openworkflow-jackson-generator</artifactId>
+        <version>8.0.0-CR2</version>
+      </dependency>
+      <dependency>
+        <groupId>cloud.openworkflow.sdk</groupId>
+        <artifactId>openworkflow-mermaid</artifactId>
+        <version>8.0.0-CR2</version>
+      </dependency>
+      <dependency>
+        <groupId>cloud.openworkflow.sdk</groupId>
+        <artifactId>openworkflow-persistence-api</artifactId>
+        <version>8.0.0-CR2</version>
+      </dependency>
+      <dependency>
+        <groupId>cloud.openworkflow.sdk</groupId>
+        <artifactId>openworkflow-persistence-big-map</artifactId>
+        <version>8.0.0-CR2</version>
+      </dependency>
+      <dependency>
+        <groupId>cloud.openworkflow.sdk</groupId>
+        <artifactId>openworkflow-persistence-mvstore</artifactId>
+        <version>8.0.0-CR2</version>
+      </dependency>
+      <dependency>
+        <groupId>cloud.openworkflow.sdk</groupId>
+        <artifactId>openworkflow-persistence-tests</artifactId>
+        <version>8.0.0-CR2</version>
+      </dependency>
+      <dependency>
+        <groupId>cloud.openworkflow.sdk</groupId>
+        <artifactId>openworkflow-serialization</artifactId>
+        <version>8.0.0-CR2</version>
+      </dependency>
+      <dependency>
+        <groupId>cloud.openworkflow.sdk</groupId>
+        <artifactId>openworkflow-types</artifactId>
+        <version>8.0.0-CR2</version>
+      </dependency>
+      <dependency>
+        <groupId>cloud.openworkflow.sdk</groupId>
+        <artifactId>openworkflow-types-generator</artifactId>
+        <version>8.0.0-CR2</version>
+      </dependency>
+      <dependency>
         <groupId>co.elastic.clients</groupId>
         <artifactId>elasticsearch-java</artifactId>
         <version>9.4.10</version>
@@ -966,6 +1141,11 @@
         <version>2.28.8</version>
       </dependency>
       <dependency>
+        <groupId>com.github.os72</groupId>
+        <artifactId>protoc-jar</artifactId>
+        <version>3.11.4</version>
+      </dependency>
+      <dependency>
         <groupId>com.github.spotbugs</groupId>
         <artifactId>spotbugs-annotations</artifactId>
         <version>3.1.12</version>
@@ -994,6 +1174,11 @@
         <groupId>com.github.victools</groupId>
         <artifactId>jsonschema-module-swagger-2</artifactId>
         <version>5.0.0</version>
+      </dependency>
+      <dependency>
+        <groupId>com.github.zafarkhaja</groupId>
+        <artifactId>java-semver</artifactId>
+        <version>0.10.2</version>
       </dependency>
       <dependency>
         <groupId>com.google.api</groupId>
@@ -1384,6 +1569,11 @@
       <dependency>
         <groupId>com.h2database</groupId>
         <artifactId>h2</artifactId>
+        <version>2.5.252</version>
+      </dependency>
+      <dependency>
+        <groupId>com.h2database</groupId>
+        <artifactId>h2-mvstore</artifactId>
         <version>2.5.252</version>
       </dependency>
       <dependency>
@@ -2563,6 +2753,16 @@
         <version>3.0.0</version>
       </dependency>
       <dependency>
+        <groupId>io.cloudevents</groupId>
+        <artifactId>cloudevents-core</artifactId>
+        <version>3.0.0</version>
+      </dependency>
+      <dependency>
+        <groupId>io.cloudevents</groupId>
+        <artifactId>cloudevents-json-jackson3</artifactId>
+        <version>5.1.0</version>
+      </dependency>
+      <dependency>
         <groupId>io.debezium</groupId>
         <artifactId>debezium-api</artifactId>
         <version>3.7.1.Final</version>
@@ -3354,6 +3554,11 @@
         <groupId>io.fabric8.kubernetes</groupId>
         <artifactId>kubernetes-karaf</artifactId>
         <version>8.0.0</version>
+      </dependency>
+      <dependency>
+        <groupId>io.github.classgraph</groupId>
+        <artifactId>classgraph</artifactId>
+        <version>4.8.200</version>
       </dependency>
       <dependency>
         <groupId>io.grpc</groupId>
@@ -5955,6 +6160,171 @@
         <groupId>io.quarkiverse.cxf</groupId>
         <artifactId>quarkus-cxf-xjc-plugins-deployment</artifactId>
         <version>4.0.0</version>
+      </dependency>
+      <dependency>
+        <groupId>io.quarkiverse.flow</groupId>
+        <artifactId>quarkus-flow</artifactId>
+        <version>2.0.0-CR1</version>
+      </dependency>
+      <dependency>
+        <groupId>io.quarkiverse.flow</groupId>
+        <artifactId>quarkus-flow-db-migration</artifactId>
+        <version>2.0.0-CR1</version>
+      </dependency>
+      <dependency>
+        <groupId>io.quarkiverse.flow</groupId>
+        <artifactId>quarkus-flow-db-migration-deployment</artifactId>
+        <version>2.0.0-CR1</version>
+      </dependency>
+      <dependency>
+        <groupId>io.quarkiverse.flow</groupId>
+        <artifactId>quarkus-flow-db-migration-quartz</artifactId>
+        <version>2.0.0-CR1</version>
+      </dependency>
+      <dependency>
+        <groupId>io.quarkiverse.flow</groupId>
+        <artifactId>quarkus-flow-db-migration-quartz-deployment</artifactId>
+        <version>2.0.0-CR1</version>
+      </dependency>
+      <dependency>
+        <groupId>io.quarkiverse.flow</groupId>
+        <artifactId>quarkus-flow-deployment</artifactId>
+        <version>2.0.0-CR1</version>
+      </dependency>
+      <dependency>
+        <groupId>io.quarkiverse.flow</groupId>
+        <artifactId>quarkus-flow-dev</artifactId>
+        <version>2.0.0-CR1</version>
+      </dependency>
+      <dependency>
+        <groupId>io.quarkiverse.flow</groupId>
+        <artifactId>quarkus-flow-durable-kubernetes</artifactId>
+        <version>2.0.0-CR1</version>
+      </dependency>
+      <dependency>
+        <groupId>io.quarkiverse.flow</groupId>
+        <artifactId>quarkus-flow-durable-kubernetes-deployment</artifactId>
+        <version>2.0.0-CR1</version>
+      </dependency>
+      <dependency>
+        <groupId>io.quarkiverse.flow</groupId>
+        <artifactId>quarkus-flow-grpc</artifactId>
+        <version>2.0.0-CR1</version>
+      </dependency>
+      <dependency>
+        <groupId>io.quarkiverse.flow</groupId>
+        <artifactId>quarkus-flow-grpc-deployment</artifactId>
+        <version>2.0.0-CR1</version>
+      </dependency>
+      <dependency>
+        <groupId>io.quarkiverse.flow</groupId>
+        <artifactId>quarkus-flow-jpa</artifactId>
+        <version>2.0.0-CR1</version>
+      </dependency>
+      <dependency>
+        <groupId>io.quarkiverse.flow</groupId>
+        <artifactId>quarkus-flow-jpa-deployment</artifactId>
+        <version>2.0.0-CR1</version>
+      </dependency>
+      <dependency>
+        <groupId>io.quarkiverse.flow</groupId>
+        <artifactId>quarkus-flow-langchain4j</artifactId>
+        <version>2.0.0-CR1</version>
+      </dependency>
+      <dependency>
+        <groupId>io.quarkiverse.flow</groupId>
+        <artifactId>quarkus-flow-langchain4j-deployment</artifactId>
+        <version>2.0.0-CR1</version>
+      </dependency>
+      <dependency>
+        <groupId>io.quarkiverse.flow</groupId>
+        <artifactId>quarkus-flow-messaging</artifactId>
+        <version>2.0.0-CR1</version>
+      </dependency>
+      <dependency>
+        <groupId>io.quarkiverse.flow</groupId>
+        <artifactId>quarkus-flow-messaging-deployment</artifactId>
+        <version>2.0.0-CR1</version>
+      </dependency>
+      <dependency>
+        <groupId>io.quarkiverse.flow</groupId>
+        <artifactId>quarkus-flow-mvstore</artifactId>
+        <version>2.0.0-CR1</version>
+      </dependency>
+      <dependency>
+        <groupId>io.quarkiverse.flow</groupId>
+        <artifactId>quarkus-flow-mvstore-deployment</artifactId>
+        <version>2.0.0-CR1</version>
+      </dependency>
+      <dependency>
+        <groupId>io.quarkiverse.flow</groupId>
+        <artifactId>quarkus-flow-oidc</artifactId>
+        <version>2.0.0-CR1</version>
+      </dependency>
+      <dependency>
+        <groupId>io.quarkiverse.flow</groupId>
+        <artifactId>quarkus-flow-oidc-deployment</artifactId>
+        <version>2.0.0-CR1</version>
+      </dependency>
+      <dependency>
+        <groupId>io.quarkiverse.flow</groupId>
+        <artifactId>quarkus-flow-opentelemetry</artifactId>
+        <version>2.0.0-CR1</version>
+      </dependency>
+      <dependency>
+        <groupId>io.quarkiverse.flow</groupId>
+        <artifactId>quarkus-flow-opentelemetry-deployment</artifactId>
+        <version>2.0.0-CR1</version>
+      </dependency>
+      <dependency>
+        <groupId>io.quarkiverse.flow</groupId>
+        <artifactId>quarkus-flow-persistence-common</artifactId>
+        <version>2.0.0-CR1</version>
+      </dependency>
+      <dependency>
+        <groupId>io.quarkiverse.flow</groupId>
+        <artifactId>quarkus-flow-persistence-common-deployment</artifactId>
+        <version>2.0.0-CR1</version>
+      </dependency>
+      <dependency>
+        <groupId>io.quarkiverse.flow</groupId>
+        <artifactId>quarkus-flow-quartz-scheduler</artifactId>
+        <version>2.0.0-CR1</version>
+      </dependency>
+      <dependency>
+        <groupId>io.quarkiverse.flow</groupId>
+        <artifactId>quarkus-flow-quartz-scheduler-deployment</artifactId>
+        <version>2.0.0-CR1</version>
+      </dependency>
+      <dependency>
+        <groupId>io.quarkiverse.flow</groupId>
+        <artifactId>quarkus-flow-redis</artifactId>
+        <version>2.0.0-CR1</version>
+      </dependency>
+      <dependency>
+        <groupId>io.quarkiverse.flow</groupId>
+        <artifactId>quarkus-flow-redis-deployment</artifactId>
+        <version>2.0.0-CR1</version>
+      </dependency>
+      <dependency>
+        <groupId>io.quarkiverse.flow</groupId>
+        <artifactId>quarkus-flow-runner</artifactId>
+        <version>2.0.0-CR1</version>
+      </dependency>
+      <dependency>
+        <groupId>io.quarkiverse.flow</groupId>
+        <artifactId>quarkus-flow-runner-deployment</artifactId>
+        <version>2.0.0-CR1</version>
+      </dependency>
+      <dependency>
+        <groupId>io.quarkiverse.flow</groupId>
+        <artifactId>quarkus-flow-scheduler</artifactId>
+        <version>2.0.0-CR1</version>
+      </dependency>
+      <dependency>
+        <groupId>io.quarkiverse.flow</groupId>
+        <artifactId>quarkus-flow-scheduler-deployment</artifactId>
+        <version>2.0.0-CR1</version>
       </dependency>
       <dependency>
         <groupId>io.quarkiverse.fory</groupId>
@@ -21845,6 +22215,11 @@
         <version>4.0.9</version>
       </dependency>
       <dependency>
+        <groupId>org.glassfish.jersey.core</groupId>
+        <artifactId>jersey-client</artifactId>
+        <version>4.0.3</version>
+      </dependency>
+      <dependency>
         <groupId>org.graalvm.js</groupId>
         <artifactId>js-language</artifactId>
         <version>25.5.5.0.3</version>
@@ -22873,6 +23248,11 @@
         <groupId>org.json</groupId>
         <artifactId>json</artifactId>
         <version>20260814</version>
+      </dependency>
+      <dependency>
+        <groupId>org.jsonschema2pojo</groupId>
+        <artifactId>jsonschema2pojo-core</artifactId>
+        <version>1.3.3</version>
       </dependency>
       <dependency>
         <groupId>org.jsoup</groupId>
@@ -27043,6 +27423,11 @@
         <groupId>tools.jackson.datatype</groupId>
         <artifactId>jackson-datatype-eclipse-collections</artifactId>
         <version>3.1.8</version>
+      </dependency>
+      <dependency>
+        <groupId>tools.jackson.datatype</groupId>
+        <artifactId>jackson-datatype-fastutil</artifactId>
+        <version>3.3.0</version>
       </dependency>
       <dependency>
         <groupId>tools.jackson.datatype</groupId>
